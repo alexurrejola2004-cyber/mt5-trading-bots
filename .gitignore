@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Datos privados o de terceros: no se suben a GitHub
+logs/
+results/
+data/
+*_backup.xml
+.env
+
+# Notas personales (no son parte del portafolio)
+docs/perfil_freelance.md

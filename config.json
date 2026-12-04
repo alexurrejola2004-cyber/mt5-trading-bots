@@ -1,0 +1,45 @@
+{
+  "symbol": "EURUSD",
+  "timeframe": "M5",
+  "magic": 73100501,
+  "pip_size": 0.0001,
+  "server_utc_offset": "ny_close",
+
+  "session": {
+    "range_start": "00:00",
+    "range_end": "07:00",
+    "trade_start": "07:00",
+    "trade_end": "11:00",
+    "close_time": "20:00"
+  },
+
+  "filters": {
+    "min_range_pips": 8,
+    "max_range_pips": 40,
+    "buffer_pips": 1.0
+  },
+
+  "exits": {
+    "sl_mode": "mid",
+    "rr": 1.5
+  },
+
+  "risk": {
+    "risk_percent": 0.5
+  },
+
+  "backtest": {
+    "spread_pips": 0.8,
+    "initial_balance": 10000,
+    "bars": 100000
+  },
+
+  "live": {
+    "dry_run": true,
+    "allow_live_account": false,
+    "poll_seconds": 15,
+    "heartbeat_minutes": 30,
+    "deviation_points": 10,
+    "terminal_path": null
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "symbol": "USDJPY",
+  "timeframe": "M5",
+  "magic": 73100502,
+  "pip_size": 0.01,
+  "point": 0.001,
+  "server_utc_offset": "ny_close",
+
+  "box": {
+    "start": "19:00",
+    "end": "23:00",
+    "min_bars": 40,
+    "min_pips": 2.0,
+    "median_ratio": 1.0,
+    "median_sessions": 20
+  },
+
+  "entries": {
+    "end": "03:00",
+    "max_spread_pips": 3.0
+  },
+
+  "exits": {
+    "exit_time": "12:00",
+    "news_exit": true,
+    "news_minutes_before": 1,
+    "news_file": "data/breakout_usd_events.csv"
+  },
+
+  "risk": {
+    "risk_percent": 0.5,
+    "brake_window": 20,
+    "brake_threshold_r": -4.0
+  },
+
+  "backtest": {
+    "spread_pips": null,
+    "initial_balance": 10000,
+    "bars": 100000
+  }
+}
